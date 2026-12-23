@@ -14,7 +14,10 @@
 
 /* 16MB flash: use top 64KB (16 sectors) for data storage */
 #define FLASH_STORAGE_SIZE  65536
-#define FLASH_TARGET_OFFSET (16 * 1024 * 1024 - (FLASH_STORAGE_SIZE))
+/* ... or, installed by frank-kickstart, the 64KB below it: the launcher is the
+ * last 256KB, and its mark ends the 4KB before that */
+#define FLASH_TARGET_OFFSET (*(const uint32_t *)(XIP_BASE + 0xFBFFFC) == 0x3836D91A ? \
+    0xFBF000 - FLASH_STORAGE_SIZE : 16 * 1024 * 1024 - FLASH_STORAGE_SIZE)
 
 uint32_t flash_get_write_offset(uint8_t sector) {
     return sector < 16 ? FLASH_TARGET_OFFSET + sector * 4096 : 0;
