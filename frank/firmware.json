@@ -1,0 +1,68 @@
+{
+  "$schema": "https://raw.githubusercontent.com/rh1tech/frank-firmware/main/schema/firmware.schema.json",
+  "schema": 1,
+  "slug": "frank-manul",
+  "name": "frank-manul",
+  "category": "os",
+  "authors": [
+    "Mikhail Matveev"
+  ],
+  "psram": "required",
+  "audio": [],
+  "text": {
+    "en": {
+      "excerpt": "A text browser for web pages, over an ESP-01 WiFi module with the Netcard firmware on it.",
+      "summary": "A text browser for web pages, over an ESP-01 WiFi module with the Netcard firmware on it. Needs a PS/2 keyboard.",
+      "highlights": [
+        "HTTP and HTTPS over ESP-01 WiFi (frank-netcard).",
+        "Pages rendered as text on HDMI.",
+        "PS/2 keyboard navigation."
+      ]
+    },
+    "ru": {
+      "excerpt": "Текстовый браузер. Выходит в сеть через WiFi-модуль ESP-01 с прошивкой Netcard. Нужна клавиатура PS/2.",
+      "summary": "Текстовый браузер. Выходит в сеть через WiFi-модуль ESP-01 с прошивкой Netcard. Нужна клавиатура PS/2.",
+      "highlights": [
+        "HTTP и HTTPS через WiFi ESP-01 (frank-netcard).",
+        "Страницы в текстовом виде по HDMI.",
+        "Навигация с PS/2-клавиатуры."
+      ]
+    },
+    "uk": {
+      "excerpt": "Текстовий браузер. Виходить у мережу через WiFi-модуль ESP-01 із прошивкою Netcard. Потрібна клавіатура PS/2.",
+      "summary": "Текстовий браузер. Виходить у мережу через WiFi-модуль ESP-01 із прошивкою Netcard. Потрібна клавіатура PS/2.",
+      "highlights": [
+        "HTTP і HTTPS через WiFi ESP-01 (frank-netcard).",
+        "Сторінки в текстовому вигляді через HDMI.",
+        "Навігація з PS/2-клавіатури."
+      ]
+    },
+    "be": {
+      "excerpt": "Тэкставы браўзер. Выходзіць у сетку праз WiFi-модуль ESP-01 з прашыўкай Netcard. Патрэбна клавіятура PS/2.",
+      "summary": "Тэкставы браўзер. Выходзіць у сетку праз WiFi-модуль ESP-01 з прашыўкай Netcard. Патрэбна клавіятура PS/2.",
+      "highlights": [
+        "HTTP і HTTPS праз WiFi ESP-01 (frank-netcard).",
+        "Старонкі ў тэкставым выглядзе праз HDMI.",
+        "Навігацыя з PS/2-клавіятуры."
+      ]
+    },
+    "de": {
+      "excerpt": "Ein Textbrowser fürs Web, über ein ESP-01-WLAN-Modul mit der Netcard-Firmware.",
+      "summary": "Ein Textbrowser fürs Web, über ein ESP-01-WLAN-Modul mit der Netcard-Firmware. Braucht eine PS/2-Tastatur.",
+      "highlights": [
+        "HTTP und HTTPS über ESP-01-WLAN (frank-netcard).",
+        "Seiten als Text über HDMI.",
+        "Navigation per PS/2-Tastatur."
+      ]
+    }
+  },
+  "screenshots": [],
+  "entries": [
+    {
+      "id": "manul",
+      "title": "frank-manul",
+      "description": "Text web browser for FRANK (HTTP/HTTPS over ESP-01 WiFi).",
+      "launcher": false
+    }
+  ]
+}
